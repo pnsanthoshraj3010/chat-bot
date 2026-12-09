@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "624241722819",
+    "project_id": "chatbot-3de61",
+    "storage_bucket": "chatbot-3de61.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624241722819:android:8f323f0ab7bc10144a6976",
+        "android_client_info": {
+          "package_name": "com.example.chatbot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVD8NK5uw3wMt_nokxzdxdrXCjgI_UrQY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
